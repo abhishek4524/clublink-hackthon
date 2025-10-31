@@ -97,10 +97,10 @@ const Navbar = () => {
             </button>
 
             {/* Notifications */}
-            <button className="p-2 text-gray-500 hover:text-gray-700 hover:bg-gray-100 rounded-lg transition duration-200 relative">
+            <Link to="notifications" className="p-2 text-gray-500 hover:text-gray-700 hover:bg-gray-100 rounded-lg transition duration-200 relative">
               <Bell className="h-5 w-5" />
               <span className="absolute -top-1 -right-1 h-3 w-3 bg-red-500 rounded-full"></span>
-            </button>
+            </Link>
 
             {isLoggedIn ? (
               /* User Profile Dropdown */
@@ -172,9 +172,9 @@ const Navbar = () => {
           <div className="md:hidden flex items-center space-x-2">
             {isLoggedIn && (
               <>
-                <button className="p-2 text-gray-500 hover:text-gray-700">
+                <Link to="notifications" className="p-2 text-gray-500 hover:text-gray-700">
                   <Bell className="h-5 w-5" />
-                </button>
+                </Link>
                 <img
                   src={user.avatar}
                   alt={user.name}
